@@ -1,0 +1,357 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0.4rem 0.5rem 0.4rem 2rem;
+  background: linear-gradient(135deg, #1a237e 0%, #0d47a1 100%);
+  color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 9999; /* High z-index to ensure navbar stays above all content */
+  height: 80px; /* Fixed height for consistent spacing */
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+  gap: 0.7rem; /* Reduced gap for tighter alignment */
+}
+
+.navbar-menu {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem; /* Further reduced gap from 0.5rem to 0.25rem for very tight spacing */
+}
+
+.navbar-end {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-left: 0;
+  margin-right: 0;
+  padding-right: 0;
+}
+
+/* Notification Bell Container */
+.notification-bell-container {
+  display: flex;
+  align-items: center;
+  margin-left: 0;
+}
+
+.notification-bell-container .MuiIconButton-root {
+  color: white;
+  padding: 4px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  width: 32px;
+  height: 32px;
+  min-width: 32px;
+}
+
+.notification-bell-container .MuiIconButton-root:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.notification-bell-container .MuiBadge-badge {
+  background-color: #f44336;
+  color: white;
+  font-size: 0.65rem;
+  font-weight: 600;
+  min-width: 16px;
+  height: 16px;
+  border-radius: 8px;
+  border: 1px solid #1a237e;
+}
+
+.notification-bell-container .MuiSvgIcon-root {
+  font-size: 1.1rem;
+}
+
+@media (max-width: 1200px) {
+  .navbar-end {
+    margin-left: 0;
+  }
+}
+@media (max-width: 768px) {
+  .navbar-end {
+    margin-left: 0;
+    margin-right: 0;
+    padding-right: 0;
+  }
+  
+  .notification-bell-container {
+    margin-left: 0;
+  }
+  
+  .notification-bell-container .MuiIconButton-root {
+    width: 28px;
+    height: 28px;
+    min-width: 28px;
+    padding: 3px;
+  }
+  
+  .notification-bell-container .MuiSvgIcon-root {
+    font-size: 1rem;
+  }
+}
+
+.logo {
+  text-decoration: none;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logo-text {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  font-family: 'Poppins', sans-serif;
+  color: white;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: white;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.nav-link.active {
+  color: white;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.nav-icon {
+  font-size: 1rem; /* Reduced icon size from 1.2rem to 1rem */
+  color: white;
+}
+
+.nav-label {
+  font-size: 0.85rem; /* Reduced font size from 0.95rem to 0.85rem */
+  font-weight: 500;
+  color: white;
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.user-name {
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: white;
+}
+
+.user-role {
+  font-size: 0.8rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 12px;
+  text-transform: capitalize;
+}
+
+.user-role.student {
+  background: rgba(76, 175, 80, 0.2);
+  color: #81c784;
+}
+
+.user-role.faculty {
+  background: rgba(33, 150, 243, 0.2);
+  color: #64b5f6;
+}
+
+.user-role.admin {
+  background: rgba(156, 39, 176, 0.2);
+  color: #ba68c8;
+}
+
+.logout-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.logout-button:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.logout-icon {
+  font-size: 1.1rem;
+  color: white;
+}
+
+.student-header-avatar-group {
+  display: flex;
+  align-items: center;
+  position: relative;
+  gap: 0.5rem;
+  margin-right: 0;
+}
+
+.student-header-hi {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #ffffff;
+  background: #6385b9;
+  padding: 0.4rem 1rem 0.4rem 1rem;
+  border-radius: 18px;
+  margin-right: 0.2rem;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
+
+.student-header-avatar {
+  width: 38px;
+  height: 38px;
+  background: #e0e7ef;
+  color: #2d3a4a;
+  font-size: 1.3rem;
+  font-weight: 700;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  transition: background 0.2s;
+}
+.student-header-avatar:hover {
+  background: #d1e0f7;
+}
+
+.student-header-dropdown {
+  position: absolute;
+  top: 48px;
+  right: 0;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.13);
+  min-width: 160px;
+  z-index: 100;
+  padding: 0.3rem 0;
+  display: flex;
+  flex-direction: column;
+  animation: fadeInDropdown 0.18s;
+}
+
+@keyframes fadeInDropdown {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.student-header-dropdown-item {
+  padding: 0.7rem 1.2rem;
+  font-size: 1rem;
+  color: #222;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  transition: background 0.18s;
+}
+.student-header-dropdown-item:hover {
+  background: #f5f7fa;
+}
+.student-header-dropdown-item.logout {
+  color: #e53935;
+  border-top: 1px solid #f0f0f0;
+  margin-top: 2px;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .navbar {
+    padding: 0.4rem 0.3rem 0.4rem 1rem;
+    height: 70px;
+  }
+
+  .nav-label {
+    display: none;
+  }
+
+  .user-name {
+    display: none;
+  }
+
+  .navbar-menu {
+    gap: 0.5rem;
+  }
+
+  .nav-link {
+    padding: 0.5rem;
+  }
+  .header-right {
+    gap: 0.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    height: 60px;
+    padding: 0.4rem 0.2rem 0.4rem 1rem;
+  }
+
+  .logo-text {
+    font-size: 1.2rem;
+  }
+
+  .navbar-end {
+    gap: 0.5rem;
+  }
+
+  .user-role {
+    font-size: 0.7rem;
+    padding: 0.1rem 0.3rem;
+  }
+}
+
+/* Responsive for avatar group */
+@media (max-width: 900px) {
+  .student-header-hi {
+    font-size: 0.95rem;
+    padding: 0.3rem 0.7rem;
+  }
+  .student-header-avatar {
+    width: 32px;
+    height: 32px;
+    font-size: 1.05rem;
+  }
+  .student-header-avatar-group {
+    gap: 0.4rem;
+    margin-right: 0;
+  }
+  .notification-bell-container {
+    margin-left: 0;
+  }
+  .student-header-dropdown {
+    min-width: 120px;
+    top: 40px;
+  }
+} 
